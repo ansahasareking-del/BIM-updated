@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BIM 1.0 | Student Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<h1>BIM 1.0</h1>
+<nav aria-label="Main">
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="index.html#about">About</a>
+<a href="index.html#features">Features</a>
+<a href="resources.html">Resources</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+
+
+    <div class="auth-container">
+
+        <h2>Student Registration</h2>
+
+        <p>Create your BIM 1.0 account.</p>
+
+        <form id="registerForm">
+
+            <label for="regName">Full Name</label>
+<input type="text" id="regName" placeholder="Full Name" required>
+
+              <br>
+
+            <label for="registerField1">Email Address</label>
+<input id="registerField1" type="email" placeholder="Email Address" required>
+            
+            <br>
+
+            <label for="registerField2">Index Number</label>
+<input id="registerField2" type="text" placeholder="Index Number" required>
+            
+            <br>
+
+            <label for="registerField3">Programme</label>
+<input id="registerField3" type="text" placeholder="Programme" required> 
+            
+            <br>
+
+            <label for="regPassword">Create Password (8+ characters)</label>
+<input type="password" id="regPassword" minlength="8" placeholder="Create Password (8+ characters)" required>
+            
+            <br>
+
+            <label for="regConfirm">Confirm Password</label>
+<input type="password" id="regConfirm" placeholder="Confirm Password" required>
+            
+            <br>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p>Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+        <a href="index.html">Back to Home</a>
+
+    </div>
+
+    </main>
+<footer><p>&copy; 2026 BIM 1.0</p></footer>
+<script src="script.js"></script>
+
+</body>
+
+</html>

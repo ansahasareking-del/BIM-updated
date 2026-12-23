@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biomedical Toolkit | BIM 1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="courses.html">My Courses</a></li>
+            <li><a href="resources.html">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Study Planner</a></li>
+            <li><a href="cwa.html">CWA Calculator</a></li>
+            <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="toolkit.html" class="active">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+    </aside>
+
+    <main class="main-content">
+        <section class="create-discussion">
+            <h2>Pressure: mmHg to kPa</h2>
+            <label for="mmhg">Pressure in mmHg</label>
+<input type="number" step="any" id="mmhg" placeholder="Pressure in mmHg">
+            <h3 id="kpaResult"></h3>
+        </section>
+
+        <section class="create-discussion">
+            <h2>Ohm's Law: current</h2>
+            <label for="volts">Voltage (V)</label>
+<input type="number" step="any" id="volts" placeholder="Voltage (V)">
+            <label for="ohms">Resistance (ohms)</label>
+<input type="number" step="any" id="ohms" placeholder="Resistance (ohms)">
+            <h3 id="ampResult"></h3>
+        </section>
+
+        <section class="create-discussion">
+            <h2>Two resistors</h2>
+            <label for="r1">R1 (ohms)</label>
+<input type="number" step="any" id="r1" placeholder="R1 (ohms)">
+            <label for="r2">R2 (ohms)</label>
+<input type="number" step="any" id="r2" placeholder="R2 (ohms)">
+            <h3 id="resistorResult"></h3>
+        </section>
+
+        <section class="create-discussion">
+            <h2>Molarity</h2>
+            <label for="grams">Mass of solute (g)</label>
+<input type="number" step="any" id="grams" placeholder="Mass of solute (g)">
+            <label for="molarMass">Molar mass (g/mol)</label>
+<input type="number" step="any" id="molarMass" placeholder="Molar mass (g/mol)">
+            <label for="litres">Volume of solution (L)</label>
+<input type="number" step="any" id="litres" placeholder="Volume of solution (L)">
+            <h3 id="molarResult"></h3>
+        </section>
+
+        <section class="create-discussion">
+            <h2>Mean arterial pressure (estimate, for learning only)</h2>
+            <label for="systolic">Systolic (mmHg)</label>
+<input type="number" step="any" id="systolic" placeholder="Systolic (mmHg)">
+            <label for="diastolic">Diastolic (mmHg)</label>
+<input type="number" step="any" id="diastolic" placeholder="Diastolic (mmHg)">
+            <h3 id="mapResult"></h3>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+<script src="toolkit.js"></script>
+</body>
+</html>

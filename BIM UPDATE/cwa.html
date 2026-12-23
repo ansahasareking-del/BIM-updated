@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CWA Calculator | BIM 1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="courses.html">My Courses</a></li>
+            <li><a href="resources.html">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Study Planner</a></li>
+            <li><a href="cwa.html" class="active">CWA Calculator</a></li>
+             <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+        <div class="sidebar-bottom"><a href="index.html">Logout</a></div>
+    </aside>
+    <main class="main-content">
+        <header class="dashboard-header">
+            <h2>CWA Calculator</h2>
+            <div class="student-profile"><span>Welcome, <span class="student-name">Student</span>!</span><div class="profile-icon">S</div></div>
+        </header>
+        <section class="panel">
+            <p>Enter each course's credit hours and your score out of 100. Include courses from all semesters for a cumulative result.</p>
+            <div id="cwaRows"></div>
+            <button type="button" id="addCourse">+ Add course</button>
+            <h2 id="cwaResult">Your CWA: -</h2>
+            <small>CWA = total of (credits × score) ÷ total credits. Class bands are a guide only, so confirm them in your student handbook.</small>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

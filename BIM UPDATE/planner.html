@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner | BIM 1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="courses.html">My Courses</a></li>
+            <li><a href="resources.html">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html" class="active">Study Planner</a></li>
+            <li><a href="cwa.html">CWA Calculator</a></li>
+            <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+        <div class="sidebar-bottom"><a href="index.html">Logout</a></div>
+    </aside>
+    <main class="main-content">
+        <header class="dashboard-header">
+            <h2>Study Planner</h2>
+            <div class="student-profile"><span>Welcome, <span class="student-name">Student</span>!</span><div class="profile-icon">S</div></div>
+        </header>
+        <section class="create-discussion">
+    <h2 id="timerLabel">Study time</h2>
+    <h1 id="timerDisplay">25:00</h1>
+    <button type="button" id="timerStart">Start / Pause</button>
+    <button type="button" id="timerReset">Reset</button>
+</section>
+        <section class="create-discussion">
+            <h2>Add a task</h2>
+            <form id="taskForm">
+                <label for="taskName">Task name</label>
+<input type="text" id="taskName" placeholder="e.g. Finish EE 151 assignment" required>
+                <label for="taskDate">Due date</label>
+                <input type="date" id="taskDate" required>
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+        <section class="panel">
+            <h2>My tasks (soonest first)</h2>
+            <ul id="taskList" class="task-list"></ul>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

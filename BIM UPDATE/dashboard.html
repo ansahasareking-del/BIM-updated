@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIM 1.0 | Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="courses.html">My Courses</a></li>
+            <li><a href="resources.html">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Study Planner</a></li>
+            <li><a href="cwa.html">CWA Calculator</a></li>
+            <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+        <div class="sidebar-bottom"><a href="index.html">Logout</a></div>
+    </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-header">
+
+                <h2>Student Dashboard</h2>
+
+                <div class="student-profile">
+                    <span>Welcome, <span class="student-name">Student</span>!</span>
+                    <div class="profile-icon">S</div>
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-section">
+
+                <h1>Hello, <span class="student-name">Student</span>! 👋</h1>
+
+                <p>
+                    Welcome to BIM 1.0.
+                    Your academic journey starts here.
+                </p>
+
+            </section>
+
+
+            <!-- DASHBOARD CARDS -->
+            <section class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <h3>My Courses</h3>
+                    <p id="countCourses">0</p>
+                    <span>Enrolled Courses</span>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Study Resources</h3>
+                    <p id="countResources">0</p>
+                    <span>Available Materials</span>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Study Groups</h3>
+                    <p id="countGroups">0</p>
+                    <span>Joined Groups</span>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Notifications</h3>
+                    <p id="countUnread">0</p>
+                    <span>New Updates</span>
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACCESS -->
+            <section class="quick-access">
+
+                <h2>Quick Access</h2>
+
+                <div class="quick-access-container">
+
+                    <div class="access-card">
+                        <h3>📚 Study Resources</h3>
+                        <p>Access lecture notes and learning materials.</p>
+                        <a href="resources.html">Explore Resources</a>
+                    </div>
+
+                    <div class="access-card">
+                        <h3>💬 Discussion Forum</h3>
+                        <p>Ask questions and share knowledge with students.</p>
+                        <a href="discussion-forum.html">Join Discussions</a>
+                    </div>
+
+                    <div class="access-card">
+                        <h3>👥 Study Groups</h3>
+                        <p>Connect with other students and learn together.</p>
+                        <a href="study-groups.html">Find Groups</a>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+<script src="script.js"></script>
+</body>   
+</html>

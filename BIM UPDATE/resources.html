@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Resources | BIM 1.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="courses.html">My Courses</a></li>
+            <li><a href="resources.html" class="active">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Study Planner</a></li>
+            <li><a href="cwa.html">CWA Calculator</a></li>
+            <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+        <div class="sidebar-bottom"><a href="index.html">Logout</a></div>
+    </aside>
+    <main class="main-content">
+        <header class="dashboard-header">
+            <h2>Study Resources</h2>
+            <div class="student-profile"><span>Welcome, <span class="student-name">Student</span>!</span><div class="profile-icon">S</div></div>
+        </header>
+        <section class="resources-header">
+            <h1>Study Resources</h1>
+
+            <p>
+                Access learning materials, lecture notes,
+                textbooks and past examination questions.
+            </p>
+        </section>
+
+        <section class="resources-search">
+            <label for="resourceSearch">Search for study materials</label>
+<input
+                type="text"
+                id="resourceSearch"
+                placeholder="Search for study materials..."
+            >
+
+            <button onclick="searchResources()">Search</button>
+        </section>
+
+        <section class="resource-container">
+
+            <div class="resource-card">
+                <h3>📚 Lecture Notes</h3>
+                <p>Access lecture notes and class materials.</p>
+                <a href="https://ocw.mit.edu/" target="_blank" rel="noopener">Explore Notes</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>📖 Textbooks</h3>
+                <p>Find recommended textbooks for your courses.</p>
+                <a href="https://openstax.org/subjects" target="_blank" rel="noopener">Explore Books</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>📝 Past Questions</h3>
+                <p>Practise with previous examination questions.</p>
+                <span class="soon">Coming soon</span>
+            </div>
+
+            <div class="resource-card">
+                <h3>🎥 Video Tutorials</h3>
+                <p>Improve your understanding through video lessons.</p>
+                <a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Watch Tutorials</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>📄 Research Materials</h3>
+                <p>Explore research papers and academic publications.</p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">Explore Research</a>
+            </div>
+
+            <div class="resource-card">
+                <h3>🤝 Shared Materials</h3>
+                <p>Discover learning materials shared by other students.</p>
+                <span class="soon">Coming soon</span>
+            </div>
+
+        </section>
+
+    
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

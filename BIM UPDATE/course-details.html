@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BIM 1.0 | Course Details</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="courses.html" class="active">My Courses</a></li>
+            <li><a href="resources.html">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Study Planner</a></li>
+            <li><a href="cwa.html">CWA Calculator</a></li>
+            <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+        <div class="sidebar-bottom"><a href="index.html">Logout</a></div>
+    </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="dashboard-header">
+
+                <h2>Course Details</h2>
+
+                <div class="student-profile">
+                    <span>Welcome, <span class="student-name">Student</span>!</span>
+                    <div class="profile-icon">S</div>
+                </div>
+
+            </header>
+
+
+            <!-- COURSE INTRODUCTION -->
+            <section class="course-details-intro">
+
+                <p>MY COURSES / COURSE DETAILS</p>
+
+                <h1 id="courseName">Course Name</h1>
+
+                <h3 id="courseCode">Course Code</h3>
+
+                <p id="courseDescription">
+                    Welcome to your course learning centre.
+                </p>
+
+            </section>
+
+
+            <!-- COURSE CONTENT -->
+            <section class="course-content">
+
+                <h2>Learning Centre</h2>
+
+                <div class="course-content-grid">
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">📚</div>
+
+                        <h3>Lecture Notes</h3>
+
+                        <p>
+                            Access lecture notes and materials
+                            provided for this course.
+                        </p>
+
+                        <a href="resources.html">Explore Notes</a>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">📄</div>
+
+                        <h3>PDF Materials</h3>
+
+                        <p>
+                            Access downloadable PDF documents
+                            and learning resources.
+                        </p>
+
+                        <span class="soon">Coming soon</span>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">📝</div>
+
+                        <h3>Assignments</h3>
+
+                        <p>
+                            View assignments and academic
+                            exercises for this course.
+                        </p>
+
+                        <a href="planner.html">Plan Assignments</a>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">📖</div>
+
+                        <h3>Past Questions</h3>
+
+                        <p>
+                            Practise with previous examination
+                            questions.
+                        </p>
+
+                        <span class="soon">Coming soon</span>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">💬</div>
+
+                        <h3>Course Discussions</h3>
+
+                        <p>
+                            Ask questions and share ideas
+                            with other students.
+                        </p>
+
+                        <a href="discussion-forum.html">Join Discussion</a>
+
+                    </div>
+
+
+                    <div class="learning-card">
+
+                        <div class="learning-icon">👥</div>
+
+                        <h3>Study Groups</h3>
+
+                        <p>
+                            Connect with students studying
+                            the same course.
+                        </p>
+
+                        <a href="study-groups.html">Find Study Groups</a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <a href="courses.html" class="back-course">
+                ← Back to My Courses
+            </a>
+
+        </main>
+
+    </div>
+
+
+    <!-- DISPLAY SELECTED COURSE -->
+    <script>
+
+        const courses = {
+
+            "CHEM151": {
+                name: "General Chemistry",
+                code: "CHEM 151",
+                description: "Explore chemical principles and their applications."
+            },
+
+            "COE153": {
+                name: "Engineering Technology",
+                code: "COE 153",
+                description: "Explore engineering technology and practical applications."
+            },
+
+            "EE151": {
+                name: "Applied Electricity",
+                code: "EE 151",
+                description: "Study electrical principles and circuit analysis."
+            },
+
+            "ENGL157": {
+                name: "Communication Skills",
+                code: "ENGL 157",
+                description: "Develop effective academic writing and communication skills."
+            },
+
+            "MATH151": {
+                name: "Algebra",
+                code: "MATH 151",
+                description: "Develop mathematical knowledge and problem-solving skills."
+            },
+
+            "ME161": {
+                name: "Basic Mechanics",
+                code: "ME 161",
+                description: "Study the fundamental principles of mechanics."
+            },
+
+            "BME161": {
+                name: "Cell Biology",
+                code: "BME 161",
+                description: "Explore cell structures, functions and biological processes."
+            }
+
+        };
+
+
+        const params = new URLSearchParams(window.location.search);
+
+        const selectedCode = params.get("code");
+
+        const course = courses[selectedCode];
+
+        if (course) {
+
+            document.getElementById("courseName").textContent = course.name;
+
+            document.getElementById("courseCode").textContent = course.code;
+
+            document.getElementById("courseDescription").textContent = course.description;
+
+            document.title = course.name + " | BIM 1.0";
+
+        } else {
+
+            document.getElementById("courseName").textContent = "Course Not Found";
+
+            document.getElementById("courseCode").textContent = "";
+
+            document.getElementById("courseDescription").textContent =
+                "Please return to My Courses and select a valid course.";
+
+        }
+
+    </script>
+
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Groups | BIM 1.0</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">BIM <span>1.0</span></h2>
+        <nav aria-label="Main">
+<ul class="sidebar-menu">
+            <li><a href="index.html">Home</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="courses.html">My Courses</a></li>
+            <li><a href="resources.html">Study Resources</a></li>
+            <li><a href="discussion-forum.html">Discussion Forum</a></li>
+            <li><a href="study-groups.html" class="active">Study Groups</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="planner.html">Study Planner</a></li>
+            <li><a href="cwa.html">CWA Calculator</a></li>
+            <li><a href="toolkit.html">Biomedical Toolkit</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+</nav>
+        <div class="sidebar-bottom"><a href="index.html">Logout</a></div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+
+            <h2>Study Groups</h2>
+
+            <div class="student-profile">
+                <span>Welcome, <span class="student-name">Student</span>!</span>
+                <div class="profile-icon">S</div>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="forum-intro">
+
+            <h1>Study Together, Grow Together! 🤝</h1>
+
+            <p>
+                Connect with fellow students, exchange knowledge
+                and work together towards academic excellence.
+            </p>
+
+        </section>
+
+
+        <!-- SEARCH -->
+        <section class="groups-search">
+
+            <label for="groupSearch">Search for a study group</label>
+<input
+                type="text"
+                id="groupSearch"
+                placeholder="Search for a study group..."
+            >
+
+            <button onclick="searchGroups()">Search</button>
+
+        </section>
+
+
+        <!-- CREATE GROUP -->
+        <section class="create-discussion">
+
+            <h2>Create a Study Group</h2>
+
+            <p>Bring students together to learn and solve problems.</p>
+
+            <form id="groupForm">
+
+                <label for="groupName">Enter group name</label>
+<input
+                    type="text"
+                    id="groupName"
+                    placeholder="Enter group name"
+                    required
+                >
+
+                <label for="groupCourse">Group course</label>
+<select id="groupCourse" required>
+
+                    <option value="">Select Course</option>
+                    <option>General Chemistry</option>
+                    <option>Engineering Technology</option>
+                    <option>Applied Electricity</option>
+                    <option>Communication Skills</option>
+                    <option>Algebra</option>
+                    <option>Basic Mechanics</option>
+                    <option>Cell Biology</option>
+
+                </select>
+
+                <label for="groupDescription">Describe your study group</label>
+<textarea
+                    id="groupDescription"
+                    placeholder="Describe your study group"
+                    required
+                ></textarea>
+
+                <button type="submit">Create Group</button>
+
+            </form>
+
+        </section>
+
+
+        <!-- AVAILABLE GROUPS -->
+        <section class="groups-section">
+
+            <h2>Available Study Groups</h2>
+
+            <div class="groups-container" id="groupsContainer">
+
+                <div class="group-card">
+
+                    <h3>Biomedical Engineering Students</h3>
+
+                    <p>
+                        A community for biomedical engineering
+                        students to share knowledge and ideas.
+                    </p>
+
+                    <span>Course: BME 161</span>
+
+                    <button class="join-btn">Join Group</button>
+
+                </div>
+
+
+                <div class="group-card">
+
+                    <h3>Mathematics Problem Solvers</h3>
+
+                    <p>
+                        Let's solve algebra, vectors and other
+                        mathematical problems together.
+                    </p>
+
+                    <span>Course: MATH 151</span>
+
+                    <button class="join-btn">Join Group</button>
+
+                </div>
+
+
+                <div class="group-card">
+
+                    <h3>Chemistry Study Partners</h3>
+
+                    <p>
+                        Share chemistry notes and prepare
+                        for examinations together.
+                    </p>
+
+                    <span>Course: CHEM 151</span>
+
+                    <button class="join-btn">Join Group</button>
+
+                </div>
+
+
+                <div class="group-card">
+
+                    <h3>Applied Electricity Group</h3>
+
+                    <p>
+                        Discuss electrical circuits and
+                        practise calculations together.
+                    </p>
+
+                    <span>Course: EE 151</span>
+
+                    <button class="join-btn">Join Group</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
