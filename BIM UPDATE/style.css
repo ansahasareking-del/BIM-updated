@@ -1457,3 +1457,16 @@ img { max-width: 100%; }
     nav.collapsible { display: none; width: 100%; }
     nav.collapsible.open { display: flex; flex-direction: column; gap: 8px; }
 }
+a.feature-box { display: block; color: inherit; text-decoration: none; }
+body.dark #features { background: #111827; }
+/* Dark mode fixes */
+body.dark #about,
+body.dark #features,
+body.dark #resources,
+body.dark #contact {
+    background: #111827;
+}
+
+body.dark .resource a {
+    color: #93c5fd;
+}

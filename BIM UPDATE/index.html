@@ -2,230 +2,126 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   
     <title>BIM 1.0 | Student Collaboration Platform</title>
-
-    <!--connect css-->
     <link rel="stylesheet" href="style.css">
-
-    </head>
-
-
+</head>
 <body>
 
-    <!-- Navigation Bar -->
     <header>
         <h1>BIM 1.0</h1>
 
         <nav aria-label="Main">
-<a href="index.html">Home</a>
-<a href="dashboard.html">Dashboard</a>
-<a href="index.html#about">About</a>
-<a href="index.html#features">Features</a>
-<a href="resources.html">Resources</a>
-<a href="contact.html">Contact</a>
-</nav>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#features">Features</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+        </nav>
 
         <div class="nav-buttons">
-
             <a href="login.html">Login</a>
-
-            <a href="register.html" class="register-btn">
-                Register
-            </a>
+            <a href="register.html" class="register-btn">Register</a>
         </div>
-
     </header>
-<main>
 
+    <main>
 
-    <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to BIM 1.0</h2>
+                <p>Connecting students, sharing knowledge and building a better academic community.</p>
+                <a href="register.html" class="main-btn">Get Started</a>
+            </div>
+            <img src="images/students.jpg" alt="Students learning together">
+        </section>
 
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-
-            <h2>Welcome to BIM 1.0</h2>
-
+        <section id="about">
+            <h2>About BIM 1.0</h2>
             <p>
-                Connecting students, sharing knowledge
-                and building a better academic community.
+                BIM (Biomedical Interactive Mentorship) 1.0 is a student collaboration platform
+                designed to help students connect, communicate, share academic resources and
+                learn together. Our goal is to create an academic environment where students can
+                support one another, exchange ideas and improve their learning experience.
+                Join us today and be part of a vibrant student community!
             </p>
+        </section>
 
-            <a href="register.html" class="main-btn">
-                Get Started
-            </a>
-
-        </div>
-
-        <img src="images/students.jpg" alt="Students learning together">
-
-    </section>
-
-
-    <!-- About Section -->
-    <section id="about">
-
-        <h2>About BIM 1.0</h2>
-
-        <p>
-            BIM 1.0 is a student collaboration platform
-            designed to help students connect, communicate,
-            share academic resources and learn together.
-
-            Our goal is to create an academic environment
-             where students can support one another,
-              exchange ideas and improve their learning experience. 
-              Join us today and be part of a vibrant student community!
-        </p>
-
-    </section>
-
-
-    <!-- Features Section -->
-    <section id="features">
-
-        <h2>Our Features</h2>
-
-        <div class="features-container">
-
-            <div class="feature-box">
-
-                <h3>Student Community</h3>
-
-                <p>Connect and interact with other students 
-                    from different programs.
-                </p>
-
+        <section id="features">
+            <h2>Our Features</h2>
+            <div class="features-container">
+                <a class="feature-box" href="study-groups.html">
+                    <h3>Student Community</h3>
+                    <p>Find study groups and learn with others.</p>
+                </a>
+                <a class="feature-box" href="resources.html">
+                    <h3>Academic Resources</h3>
+                    <p>Access lecture notes, study materials and past questions.</p>
+                </a>
+                <a class="feature-box" href="projects.html">
+                    <h3>Collaboration</h3>
+                    <p>Explore and plan academic projects.</p>
+                </a>
+                <a class="feature-box" href="discussion-forum.html">
+                    <h3>Communication</h3>
+                    <p>Try the discussion forum (demo).</p>
+                </a>
             </div>
+        </section>
 
-            <div class="feature-box">
+        <section id="resources">
+            <h2>Student Resources</h2>
+            <p>Find useful materials to support your studies.</p>
 
-                <h3>Academic Resources</h3>
+            <label for="searchInput">Search for academic resources</label>
+            <input type="text" id="searchInput" placeholder="Search for academic resources...">
+            <button onclick="searchWebsite()">Search</button>
 
-                <p>
-                    Access useful lectures,
-                    study materials and past questions.
-                </p>
-
+            <div id="resourceList">
+                <div class="resource">
+                    <h3>Lecture Notes</h3>
+                    <p><a href="resources.html">Access lecture notes and study materials.</a></p>
+                </div>
+                <div class="resource">
+                    <h3>Past Questions</h3>
+                    <p>Practise with previous examination questions.</p>
+                </div>
+                <div class="resource">
+                    <h3>Study Groups</h3>
+                    <p><a href="study-groups.html">Join other students for group studies.</a></p>
+                </div>
+                <div class="resource">
+                    <h3>KNUST Website</h3>
+                    <p><a href="https://www.knust.edu.gh/" target="_blank" rel="noopener">Visit KNUST</a></p>
+                </div>
             </div>
+        </section>
 
-            <div class="feature-box">
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions or suggestions? Get in touch with us.</p>
 
-                <h3>Collaboration</h3>
+            <form id="contactForm">
+                <label for="indexField1">Your Name</label>
+                <input id="indexField1" type="text" placeholder="Your Name" required>
 
-                <p>Work together with other students 
-                    on academic activities.
-                </p>
+                <label for="indexField2">Your Email</label>
+                <input id="indexField2" type="email" placeholder="Your Email" required>
 
-            </div>
+                <label for="indexField3">Write your message</label>
+                <textarea id="indexField3" placeholder="Write your message"></textarea>
 
-            <div class="feature-box">
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
 
-                <h3>Communication</h3>
-
-                <p>Share ideas and communicate
-                     with other members.</p>
-            </div>
-
-        </div>
-
-    </section>
-                
-
-    <!-- Resources Section -->
-
-    <section id="resources">
-<h2>Student Resources</h2>
-        <p>Find useful materials to support your studies.</p>
-
-        <label for="searchInput">Search for academic resources</label>
-<input
-            type="text"
-            id="searchInput"
-            placeholder="Search for academic resources..."
-        >
-
-        <button onclick="searchWebsite()">
-            Search
-            
-        </button>
-
-        <!-- Available Resources -->
-
-        <div id="resourceList">
-
-            <div class="resource">
-
-                <h3>Lecture Notes</h3>
-
-                <p>
-                    Access lecture notes and study materials.
-                </p>
-            </div>
-
-            <div class="resource">
-                <h3>Past Questions</h3>
-                <p>Practise with previous examination questions.</p>
-            </div>
-
-            <div class="resource">
-                <h3>Study Groups</h3>
-                <p>Join other students for group studies.</p>
-            </div>
-
-            <div class="resource">
-                <h3>KNUST Website</h3>
-                <p>
-                    <a href="https://www.knust.edu.gh/" target="_blank">
-                        Visit KNUST
-                    </a>
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Contact Section -->
-    <section id="contact">
-
-        <h2>Contact Us</h2>
-
-        <p>Have questions or suggestions? Get in touch with us.</p>
-
-        <form id="contactForm">
-
-            <label for="indexField1">Your Name</label>
-<input id="indexField1" type="text" placeholder="Your Name" required>
-
-            <label for="indexField2">Your Email</label>
-<input id="indexField2" type="email" placeholder="Your Email" required>
-
-            <label for="indexField3">Write your message</label>
-<textarea id="indexField3" placeholder="Write your message"></textarea>
-
-            <button type="submit">Send Message</button>
-
-        </form>
-
-    </section>
-
-
-    <!-- Footer -->
     </main>
-<footer>
 
-        <p>&copy; 2026 BIM 1.0. All Rights Reserved.
-            Built with ❤️ by Asare King.
-        </p>
-
+    <footer>
+        <p>&copy; 2026 BIM 1.0. All Rights Reserved. Built with ❤️ by Asare King.</p>
     </footer>
-    <script src="script.js"></script>
 
-    
+    <script src="script.js"></script>
 </body>
 </html>
