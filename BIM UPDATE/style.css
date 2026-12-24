@@ -1470,3 +1470,8 @@ body.dark #contact {
 body.dark .resource a {
     color: #93c5fd;
 }
+.form-btn {
+    display: inline-block;
+    background: #1d4ed8;
+    color: #ffffff;
+}
